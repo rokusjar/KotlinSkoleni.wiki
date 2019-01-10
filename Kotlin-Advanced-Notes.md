@@ -28,6 +28,7 @@
    - SleepSort, @Volalite, withLock, @Sycnhronized, thread {}
 
 More
+
 8. Nullable Types != Optional
    - Optional is wrapper and it has overhead - more messy code and 2 object are used
    - kotlin just compile it to @NotNull a @Nullable - no cost
