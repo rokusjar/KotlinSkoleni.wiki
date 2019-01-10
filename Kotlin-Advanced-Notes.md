@@ -9,7 +9,7 @@
 2. **Mira - issue #5** - interop - java calling kotlin 
    - @JvmStatic, @JvmField, @JvmOverload,...
 
-3. **Vita - ???** Collections
+3. **Vita - issue #6** Collections
    - any, none, all
    - first, last, filter, find, map, flatMap, partition, sortBy, count, zip. distinct, groupBy, associateBy (only if key is unique otherwise use groupBy)
    - Why asSequancial()
