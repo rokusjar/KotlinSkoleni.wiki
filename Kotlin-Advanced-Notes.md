@@ -12,7 +12,7 @@
 3. **Vita - ???** Collections
 
 
-4. **Mira - ????" Apply, let, run, also, with in more details 
+4. **Mira - ???** Apply, let, run, also, with in more details 
    - priklady + kdy pouzit ktery podrobneji
 
    Notes:
