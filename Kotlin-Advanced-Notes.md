@@ -10,7 +10,9 @@
    - @JvmStatic, @JvmField, @JvmOverload,...
 
 3. **Vita - ???** Collections
-
+   - any, none, all
+   - first, last, filter, find, map, flatMap, partition, sortBy, count, zip. distinct, groupBy, associateBy (only if key is unique otherwise use groupBy)
+   - Why asSequancial()
 
 4. **Mira - ???** Apply, let, run, also, with in more details 
    - priklady + kdy pouzit ktery podrobneji
