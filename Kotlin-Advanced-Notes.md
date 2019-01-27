@@ -1,6 +1,6 @@
 ## Agenda
 
-1. **Vita - ???** - Helpful extensions
+1. **Vita - issue #8** - Helpful extensions
    - String not need StringUtils anymore
    - io stream - use { } for all Closeable, File.readBytes
    - measureNanoTime, measureTimeMillis
