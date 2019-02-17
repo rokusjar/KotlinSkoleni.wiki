@@ -22,25 +22,29 @@
    - no performance overhead since all are inlined, no impact on method call stack
    - Inline - don't overuse - only short functions, remember that java Hotspot is doing also inlining during runtime
 
-5. **Marcel** Spring
+5. Type model - Any, Unit, Nothing
 
-6. **Marcel** Extensions + Lambda with extension
+6. Exceptions
 
-7. **Marcel** Concurrency  
-   - SleepSort, @Volalite, withLock, @Sycnhronized, thread {}
+7. **Marcel** Spring
 
-And More if we have time
+8. **Marcel** Extensions + Lambda with receiver
 
-9. Performance
-   - build
-   - runtime - inline (lambda + ext. function)
-   - collection asSequancial()
-   - null checks are generated 
-In practice, every public function has one static call to Intrinsics.checkParameterIsNotNull() added for each non-null reference argument. These checks are not added to private functions because the compiler guarantees that the code inside a Kotlin class is null safe.
-use -Xno-param-assertions compiler option
+9. **Marcel** Concurrency  
+   - SleepSort, @Volalite, withLock, @Synchronized, thread {}
 
-Nullable Types != Optional
+10.  Nullable Types != Optional
    - Optional is wrapper and it has overhead - more messy code and 2 object are used
    - kotlin just compile it to @NotNull a @Nullable - no cost
    - assigment is easy in kotlint val s: Int? = 2
    - in java Optional<Int> s = Optional.of(2) - you have to wrap not directly assign 
+
+And More if we have time
+
+X. Performance
+   - build
+   - runtime - inline (lambda + ext. function)
+   - null checks are generated 
+In practice, every public function has one static call to Intrinsics.checkParameterIsNotNull() added for each non-null reference argument. These checks are not added to private functions because the compiler guarantees that the code inside a Kotlin class is null safe.
+use -Xno-param-assertions compiler option
+
