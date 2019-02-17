@@ -44,6 +44,7 @@ And More if we have time
 X. Performance
    - build
    - runtime - inline (lambda + ext. function)
+   - tailrec
    - null checks are generated 
 In practice, every public function has one static call to Intrinsics.checkParameterIsNotNull() added for each non-null reference argument. These checks are not added to private functions because the compiler guarantees that the code inside a Kotlin class is null safe.
 use -Xno-param-assertions compiler option
