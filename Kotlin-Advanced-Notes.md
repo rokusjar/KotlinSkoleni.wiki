@@ -30,13 +30,41 @@
 
 8. **Marcel** Extensions + Lambda with receiver
 
+fun String?.isPalindrome() = if (this == null) ... else  
+
+extension for method which is already in receiver - see screenshots
+
+scope top level, member, local + context via interface
+
+what is it in java? static method ...
+
+example
+lock.with(timeout: Long) {
+}
+
+slide example soft assertion
+
+interface LockScope { val lock: Lock }
+fun LockScope.lock(block: ...)
+lock(timeout {
+}
+
+measureWithLog {
+   ... aby call
+}
+
+inline - decompile - closure + return (not possible in Java 8)
+break, return, label, continue from lambda
+
+
+
 9. **Marcel** Concurrency  
    - SleepSort, @Volalite, withLock, @Synchronized, thread {}
 
 10.  Nullable Types != Optional
    - Optional is wrapper and it has overhead - more messy code and 2 object are used
    - kotlin just compile it to @NotNull a @Nullable - no cost
-   - assigment is easy in kotlint val s: Int? = 2
+   - assigment is easy in kotlin val s: Int? = 2
    - in java Optional<Int> s = Optional.of(2) - you have to wrap not directly assign 
 
 And More if we have time
