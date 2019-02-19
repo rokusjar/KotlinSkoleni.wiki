@@ -25,7 +25,7 @@
 5. Type model - Any, Unit, Nothing
 https://www.youtube.com/watch?v=Uizh2WlJtnk
 
-6. **Mira** Exceptions
+6. **Mira - issue #9** Exceptions
 
 7. **Marcel** Spring
 
@@ -61,7 +61,7 @@ Pcitures/Selection_124.png -132
 
 
 
-9. **Marcel** Concurrency  
+9. **Mira - issue #10** Concurrency  
    - SleepSort, @Volalite, withLock, @Synchronized, thread {}
 
 10.  Nullable Types != Optional
