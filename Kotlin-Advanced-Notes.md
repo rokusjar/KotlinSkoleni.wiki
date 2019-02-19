@@ -23,6 +23,7 @@
    - Inline - don't overuse - only short functions, remember that java Hotspot is doing also inlining during runtime
 
 5. Type model - Any, Unit, Nothing
+https://www.youtube.com/watch?v=Uizh2WlJtnk
 
 6. Exceptions
 
