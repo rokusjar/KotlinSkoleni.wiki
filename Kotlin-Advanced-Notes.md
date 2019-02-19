@@ -25,7 +25,7 @@
 5. Type model - Any, Unit, Nothing
 https://www.youtube.com/watch?v=Uizh2WlJtnk
 
-6. Exceptions
+6. **Mira** Exceptions
 
 7. **Marcel** Spring
 
@@ -55,7 +55,9 @@ measureWithLog {
 }
 
 inline - decompile - closure + return (not possible in Java 8)
+
 break, return, label, continue from lambda
+Pcitures/Selection_124.png -132 
 
 
 
