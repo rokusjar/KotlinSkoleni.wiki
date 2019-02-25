@@ -31,6 +31,14 @@ https://www.youtube.com/watch?v=Uizh2WlJtnk
 
 8. **Marcel** Extensions + Lambda with receiver
 
+inline check if mutilple methods how to handle return if put as separate function
+if (user.hasAccess()) {
+   return 
+}
+second option is to write inline fun with labmda as block 
+withAccess { user ->
+}
+
 fun String?.isPalindrome() = if (this == null) ... else  
 
 extension for method which is already in receiver - see screenshots
@@ -38,10 +46,6 @@ extension for method which is already in receiver - see screenshots
 scope top level, member, local + context via interface
 
 what is it in java? static method ...
-
-example
-lock.with(timeout: Long) {
-}
 
 slide example soft assertion
 
@@ -51,7 +55,7 @@ lock(timeout {
 }
 
 measureWithLog {
-   ... aby call
+   ... any call
 }
 
 inline - decompile - closure + return (not possible in Java 8)
@@ -77,6 +81,9 @@ X. Performance
    - runtime - inline (lambda + ext. function)
    - tailrec
    - null checks are generated 
+
+see more https://medium.com/@altavir/about-good-programmers-good-programs-and-performance-2d7b79a2ab08
+
 In practice, every public function has one static call to Intrinsics.checkParameterIsNotNull() added for each non-null reference argument. These checks are not added to private functions because the compiler guarantees that the code inside a Kotlin class is null safe.
 use -Xno-param-assertions compiler option
 
